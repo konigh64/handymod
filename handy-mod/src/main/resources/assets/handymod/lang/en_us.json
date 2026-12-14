@@ -1,0 +1,17 @@
+{
+	"key.category.handymod.main": "Phone Mod",
+	"key.handymod.open_phone": "Open phone",
+	"screen.handymod.phone.title": "Phone",
+	"screen.handymod.phone.time": "Time: %s",
+	"screen.handymod.phone.coords": "Position: X %s  Y %s  Z %s",
+	"screen.handymod.phone.name": "Player name",
+	"screen.handymod.phone.message": "Message",
+	"screen.handymod.phone.send": "Send message",
+	"screen.handymod.phone.camera": "Camera",
+	"screen.handymod.phone.close": "Close",
+	"screen.handymod.phone.status.invalid": "Please enter a valid player name and a message.",
+	"screen.handymod.phone.status.sent": "Message sent to %s.",
+	"message.handymod.camera.saved": "Photo saved: %s",
+	"message.handymod.camera.failed": "Could not save photo: %s",
+	"message.handymod.camera.unsupported": "The camera is not supported in this Minecraft version."
+}

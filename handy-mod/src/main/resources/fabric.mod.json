@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "handymod",
+	"version": "${version}",
+	"name": "Handy Mod",
+	"description": "Ein Handy-Menue auf Tastendruck: Uhrzeit, Koordinaten, Nachrichten an Spieler und eine Kamera.",
+	"authors": [],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"de.handymod.client.HandyModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": ">=26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"custom": {
+		"modmenu": {
+			"badges": [ "client" ]
+		}
+	}
+}
